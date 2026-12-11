@@ -20,8 +20,8 @@
   <a href="https://voxxai.dev/">
     <img src="https://img.shields.io/badge/Portfolio-voxxai.dev-ff1f3d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.twitch.tv/voxxxiee">
-    <img src="https://img.shields.io/badge/Twitch-Voxxai-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch (login voxxxiee)" />
+  <a href="https://www.twitch.tv/voxxaii">
+    <img src="https://img.shields.io/badge/Twitch-Voxxai-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch (login voxxaii)" />
   </a>
   <a href="https://linktree.voxxai.dev/">
     <img src="https://img.shields.io/badge/Links-linktree.voxxai.dev-e8b84a?style=for-the-badge&logoColor=0a0a0d" alt="Linktree" />
@@ -91,7 +91,7 @@ const voxxai = {
 | Gold | `#e8b84a` |
 | Text | `#f5f6fb` |
 
-Full guide: [BRAND.md on voxxai.dev](https://voxxai.dev/BRAND.md) · Twitch URL remains [`twitch.tv/voxxxiee`](https://www.twitch.tv/voxxxiee) until rename.
+Full guide: [BRAND.md on voxxai.dev](https://voxxai.dev/BRAND.md) · Twitch: [`twitch.tv/voxxaii`](https://www.twitch.tv/voxxaii).
 
 
 ---
@@ -231,7 +231,7 @@ or listening to something in the general region of:
       alt="voxxai.dev"
     />
   </a>
-  <a href="https://www.twitch.tv/voxxxiee">
+  <a href="https://www.twitch.tv/voxxaii">
     <img
       src="https://img.shields.io/badge/Twitch-Voxxai-9146FF?style=for-the-badge&logo=twitch&logoColor=white"
       alt="Twitch"
